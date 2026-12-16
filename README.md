@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi, I am Uttam Variya from Surat
 
-<!--
-**uttam-variya/UTTAM-VARIYA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA Final Year Student
 
-Here are some ideas to get you started:
+I built Blood Donation Management System using PHP MySQL HTML CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am learning AI ML
+
+I am open to Internships and Fresher Jobs
+
+My Projects
+Blood Donation Management System - Admin can manage donors and approve requests, User can register and track blood requests
+
+Connect With Me
+GitHub - uttam-variya
